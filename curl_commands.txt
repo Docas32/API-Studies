@@ -1,0 +1,23 @@
+curl -X 'POST' \
+  'http://localhost:8000/items' \
+  -H 'Content-Type: application/json' \
+  -d '{"name": "caneta", "quantity": 10}'
+
+
+
+curl -X 'GET' \
+  'http://127.0.0.1:8000/items?name=caneta'
+
+
+
+curl -X 'PUT' \
+  'http://127.0.0' \
+  -H 'Content-Type: application/json' \
+  -d '{"name": "caneta", "quantity": 15}'
+
+
+
+curl -X 'DELETE' \
+  'http://127.0.0' \
+  -H 'Content-Type: application/json' \
+  -d '{"name": "caneta"}'
